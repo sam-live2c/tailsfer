@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tailsfer</string>
+    <string name="dropbox_title">Tap to select files</string>
+    <string name="dropbox_subtitle">Choose one or more files to send</string>
+    <string name="from_label">From</string>
+    <string name="to_label">Send to</string>
+    <string name="start_button">Start</string>
+    <string name="stop_button">Stop</string>
+    <string name="show_qr_button">Show QR</string>
+    <string name="scan_qr_button">Scan QR</string>
+</resources>
